@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 310" width="1500" height="310" role="img" aria-labelledby="title description">
+  <title id="title">Road segmentation with SegFormer-B0</title>
+  <desc id="description">The encoder uses fixed weights and optional LoRA adapters. The decoder gives two scores per pixel. The road mask supplies the image overlay and the projected top view.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#48637a"/>
+    </marker>
+  </defs>
+  <rect width="1500" height="310" rx="14" fill="#f1f5f7"/>
+  <g fill="none" stroke="#48637a" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M225 155H284"/>
+    <path d="M621 155H680"/>
+    <path d="M923 155H982"/>
+    <path d="M1188 155H1234V88H1282"/>
+    <path d="M1234 155V222H1282"/>
+  </g>
+  <g fill="#fff" stroke="#91a6b7" stroke-width="2">
+    <rect x="25" y="95" width="200" height="120" rx="9"/>
+    <rect x="292" y="25" width="329" height="260" rx="9"/>
+    <rect x="688" y="95" width="235" height="120" rx="9"/>
+    <rect x="990" y="95" width="198" height="120" rx="9"/>
+    <rect x="1290" y="45" width="185" height="86" rx="9"/>
+    <rect x="1290" y="179" width="185" height="86" rx="9"/>
+  </g>
+  <rect x="308" y="102" width="297" height="70" rx="5" fill="#e6edf5"/>
+  <rect x="308" y="189" width="297" height="77" rx="5" fill="#d9f4e7"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#152c40">
+    <g font-size="29" font-weight="bold">
+      <text x="125" y="148">RGB image</text>
+      <text x="456" y="73">SegFormer-B0</text>
+      <text x="805" y="148">Decoder</text>
+      <text x="1089" y="148">Road mask</text>
+      <text x="1382" y="98">Overlay</text>
+      <text x="1382" y="232">Top view</text>
+    </g>
+    <g font-size="25" fill="#354f66">
+      <text x="125" y="184">Resize</text>
+      <text x="456" y="146">Frozen encoder</text>
+      <text x="456" y="236" fill="#075c43">Optional LoRA adapters</text>
+      <text x="805" y="184">2 scores per pixel</text>
+      <text x="1089" y="184">Original size</text>
+    </g>
+  </g>
+</svg>

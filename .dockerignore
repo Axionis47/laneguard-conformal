@@ -1,0 +1,7 @@
+*
+!pyproject.toml
+!src/
+src/*
+!src/roadseg/
+**/__pycache__/
+**/*.pyc
